@@ -31,6 +31,10 @@ def initial():
 def listar_pessoas():
     return (pessoas)
 
+@app.route("/novo deste")
+def function():
+    return "Hello World!"
+
 @app.route("/total-pessoas")
 def total():
     return {"total": len(pessoas)}
