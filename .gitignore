@@ -1,0 +1,20 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Configurações das IDEs
+.idea/
+.vscode/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Variáveis de ambiente
+.env
+
+# Dados locais
+pessoas.json
+
+# Arquivos de log
+*.log
